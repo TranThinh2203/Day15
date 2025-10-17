@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Quản Trị</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container admin-container">
+        <header class="page-header">
+            <h1>Trang Quản Trị</h1>
+            <button id="logoutBtn" class="btn">Đăng Xuất</button>
+        </header>
+
+        <main>
+            <section class="management-section">
+                <h2>Quản Lý Người Dùng</h2>
+                <div class="card">
+                    <form id="userForm">
+                        <input type="hidden" id="userId">
+                        <div class="form-group">
+                            <label for="userName">Họ Tên</label>
+                            <input type="text" id="userName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="userEmail">Email</label>
+                            <input type="email" id="userEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="userRole">Vai Trò</label>
+                            <select id="userRole" required>
+                                <option value="user">User</option>
+                                <option value="admin">Admin</option>
+                            </select>
+                        </div>
+                        <button type="submit">Lưu Người Dùng</button>
+                    </form>
+                </div>
+                <div class="table-container">
+                    <table id="userTable">
+                        <thead>
+                            <tr>
+                                <th>Họ Tên</th>
+                                <th>Email</th>
+                                <th>Vai Trò</th>
+                                <th>Hành Động</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="management-section">
+                <h2>Quản Lý Sản Phẩm</h2>
+                <div class="card">
+                    <form id="productForm">
+                        <input type="hidden" id="productId">
+                        <div class="form-group">
+                            <label for="productName">Tên Sản Phẩm</label>
+                            <input type="text" id="productName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="productPrice">Giá</label>
+                            <input type="number" id="productPrice" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="productDesc">Mô Tả</label>
+                            <input type="text" id="productDesc" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="productImage">URL Hình Ảnh</label>
+                            <input type="url" id="productImage" required>
+                        </div>
+                        <button type="submit">Lưu Sản Phẩm</button>
+                    </form>
+                </div>
+                <div class="table-container">
+                    <table id="productTable">
+                        <thead>
+                            <tr>
+                                <th>Tên Sản Phẩm</th>
+                                <th>Giá</th>
+                                <th>Mô Tả</th>
+                                <th>Hình Ảnh</th>
+                                <th>Hành Động</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>
+
